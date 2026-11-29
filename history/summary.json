@@ -4,19 +4,19 @@
     "url": "https://www.captana.io",
     "icon": "https://raw.githubusercontent.com/captana/status/master/assets/favicon.png",
     "slug": "captana-io-frontend",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.53%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
-    "time": 706,
-    "timeDay": 488,
-    "timeWeek": 585,
-    "timeMonth": 622,
+    "time": 705,
+    "timeDay": 526,
+    "timeWeek": 583,
+    "timeMonth": 620,
     "timeYear": 677,
     "dailyMinutesDown": {
-      "2026-11-29": 0
+      "2026-11-29": 7
     }
   },
   {
@@ -24,17 +24,17 @@
     "url": "$CAPTANAIO_API_BACKEND_CHECK",
     "icon": "https://raw.githubusercontent.com/captana/status/master/assets/favicon.png",
     "slug": "captana-io-api",
-    "status": "down",
+    "status": "up",
     "uptime": "99.88%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.54%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.44%",
     "time": 1820,
-    "timeDay": 1074,
-    "timeWeek": 1141,
-    "timeMonth": 1223,
-    "timeYear": 2013,
+    "timeDay": 1124,
+    "timeWeek": 1144,
+    "timeMonth": 1221,
+    "timeYear": 2012,
     "dailyMinutesDown": {
       "2026-01-07": 33,
       "2026-01-08": 15,
@@ -79,7 +79,7 @@
       "2026-05-21": 74,
       "2026-08-20": 32,
       "2026-09-12": 27,
-      "2026-11-29": 0
+      "2026-11-29": 7
     }
   }
 ]
