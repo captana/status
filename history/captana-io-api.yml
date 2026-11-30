@@ -1,7 +1,7 @@
 url: $CAPTANAIO_API_BACKEND_CHECK
 status: up
 code: 200
-responseTime: 995
-lastUpdated: 2026-11-29T23:06:49.617Z
+responseTime: 1579
+lastUpdated: 2026-11-30T23:07:38.105Z
 startTime: 2021-07-07T13:58:36.000Z
 generator: Upptime <https://github.com/upptime/upptime>
